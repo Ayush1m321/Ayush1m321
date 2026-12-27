@@ -1,0 +1,36 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    # Runs daily at 00:15 UTC (05:45 IST)
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate dark & light contribution snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Ayush1m321
+          outputs: |
+            assets/metrics/snake-light.svg?color_snake=#155EC2&color_dots=#E8EEF5,#93C5FD,#60A5FA,#2563EB,#1E3A8A
+            assets/metrics/snake-dark.svg?palette=github-dark&color_snake=#7EBFFB&color_dots=#0D1420,#173252,#1D5C96,#38BDF8,#F6C453
+
+      - name: Commit updated snake SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/metrics/snake-light.svg assets/metrics/snake-dark.svg
+          git diff --cached --quiet || git commit -m "chore: update contribution snake SVGs"
+          git push

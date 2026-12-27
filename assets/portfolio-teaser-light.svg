@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" width="760" height="412" role="img" aria-label="What&#x27;s Inside the Live Portfolio — Teaser Preview">
+<defs>
+
+</defs>
+<style><![CDATA[
+
+    .sans { font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; } .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', ui-monospace, monospace; }
+    @keyframes swayT { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+    @keyframes scrub { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(52px); } }
+    @keyframes pxB { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    .swT { transform-origin: 48px 10px; animation: swayT 3.2s ease-in-out infinite; }
+    .scB { animation: scrub 3.6s ease-in-out infinite; }
+    .pb1 { animation: pxB 2.2s ease-in-out infinite; } .pb2 { animation: pxB 2.2s ease-in-out 0.7s infinite; }
+    
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+]]></style>
+
+    <rect width="760" height="412" rx="20" fill="#FFFFFF" stroke="#CBD6E6" stroke-width="1.5"/>
+    <text class="mono" x="26" y="38" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#4F46E5">// TAP TO UNLOCK ON LIVE SITE</text>
+    <text class="mono" x="734" y="38" text-anchor="end" font-size="12.5" font-weight="700" fill="#0284C7">ayush1m321.github.io  ↗</text>
+    <g transform="translate(24, 62)"><rect width="712" height="98" rx="14" fill="#F3F6FB" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.3"/><rect x="0" y="16" width="4" height="66" rx="2" fill="#0284C7"/><text class="mono" x="24" y="28" font-size="11" font-weight="700" letter-spacing="1.2" fill="#0284C7">ONLY ON LIVE PORTFOLIO  ↗</text><text class="sans" x="24" y="55" font-size="22" font-weight="700" fill="#0B1220">PixelReveal Canvas</text><text class="sans" x="24" y="79" font-size="14.2" fill="#4B5E75">Scatter &amp; morph mosaic pixels sampled live from my portrait using your cursor.</text><g transform="translate(604, 19)"><rect x="8" y="8" width="18" height="18" rx="3" fill="#0284C7" class="pb1"/><rect x="32" y="8" width="18" height="18" rx="3" fill="#0284C7" opacity="0.4"/><rect x="56" y="8" width="18" height="18" rx="3" fill="#A16808" class="pb2"/><rect x="8" y="32" width="18" height="18" rx="3" fill="#0284C7" opacity="0.7"/><rect x="32" y="32" width="18" height="18" rx="3" fill="#047857" class="pb2"/><rect x="56" y="32" width="18" height="18" rx="3" fill="#0284C7" class="pb1"/></g></g><g transform="translate(24, 174)"><rect width="712" height="98" rx="14" fill="#F3F6FB" stroke="#4F46E5" stroke-opacity="0.45" stroke-width="1.3"/><rect x="0" y="16" width="4" height="66" rx="2" fill="#4F46E5"/><text class="mono" x="24" y="28" font-size="11" font-weight="700" letter-spacing="1.2" fill="#4F46E5">ONLY ON LIVE PORTFOLIO  ↗</text><text class="sans" x="24" y="55" font-size="22" font-weight="700" fill="#0B1220">Scroll-Scrubbed Studio Reel</text><text class="sans" x="24" y="79" font-size="14.2" fill="#4B5E75">60fps rAF-lerped reel scrubbing smoothly forward &amp; reverse as you scroll.</text><g transform="translate(604, 19)"><rect x="4" y="12" width="76" height="36" rx="8" fill="none" stroke="#4F46E5" stroke-width="2"/><line x1="14" y1="30" x2="70" y2="30" stroke="#93AFD4" stroke-width="4" stroke-linecap="round"/><rect class="scB" x="12" y="21" width="8" height="18" rx="3" fill="#4F46E5"/></g></g><g transform="translate(24, 286)"><rect width="712" height="98" rx="14" fill="#F3F6FB" stroke="#A16808" stroke-opacity="0.45" stroke-width="1.3"/><rect x="0" y="16" width="4" height="66" rx="2" fill="#A16808"/><text class="mono" x="24" y="28" font-size="11" font-weight="700" letter-spacing="1.2" fill="#A16808">ONLY ON LIVE PORTFOLIO  ↗</text><text class="sans" x="24" y="55" font-size="22" font-weight="700" fill="#0B1220">Twine Polaroid Gallery</text><text class="sans" x="24" y="79" font-size="14.2" fill="#4B5E75">Swinging hemp clothesline with pendulum physics &amp; zoomable certificates.</text><g transform="translate(604, 19)"><path d="M4 12 Q42 26 80 10" fill="none" stroke="#A16808" stroke-width="2.6"/><g class="swT"><rect x="32" y="14" width="32" height="38" rx="4" fill="#F4F1EA" stroke="#A16808" stroke-width="1.6"/></g></g></g>
+    <g fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-opacity="0.5" stroke-linecap="square"><path d="M10 24 V10 H24"/><path d="M736 10 H750 V24"/><path d="M10 388 V402 H24"/><path d="M736 402 H750 V388"/></g>
+    
+</svg>

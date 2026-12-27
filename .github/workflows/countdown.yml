@@ -1,0 +1,28 @@
+name: Update 09 Jan 2027 Countdown
+
+on:
+  schedule:
+    # Runs daily at 18:35 UTC (00:05 IST)
+    - cron: "35 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  countdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update SVG countdown text
+        run: python scripts/update_countdown.py
+      - name: Commit countdown update if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hero-dark.svg assets/hero-light.svg assets/medals-dark.svg assets/medals-light.svg assets/cert-upcoming-dark.svg assets/cert-upcoming-light.svg
+          git diff --cached --quiet || git commit -m "chore: update 09 Jan 2027 certificate countdown"
+          git push
